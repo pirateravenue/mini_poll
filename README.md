@@ -1,0 +1,2 @@
+V0 → temel anket sistemi oluşturuldu.
+V1 → en çok oy alan seçeneği bulan özellik eklendi.

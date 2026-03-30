@@ -1,0 +1,12 @@
+Mini Poll Projesi Spec:
+
+1. Kullanıcı bir anket sorusu oluşturabilmeli.
+2. Kullanıcı için 2 veya daha fazla cevap seçeneği eklenebilmeli.
+3. Kullanıcı anket için oy kullanabilmeli.
+4. Her anket için toplam oy sayısı görüntülenebilmeli.
+5. Tüm fonksiyonlar Python kodunda yazılacak:
+   - create_poll(): yeni anket oluşturur
+   - vote(): seçeneğe oy verir
+   - poll_results(): sonuçları listeler
+6. test_spec.py dosyası, yazılan fonksiyonları kontrol edip testleri geçmeli.
+7. Kullanıcı en çok oy alan seçeneği görebilmeli.
