@@ -10,3 +10,4 @@ Mini Poll Projesi Spec:
    - poll_results(): sonuçları listeler
 6. test_spec.py dosyası, yazılan fonksiyonları kontrol edip testleri geçmeli.
 7. Kullanıcı en çok oy alan seçeneği görebilmeli.
+8. Kullanıcı oy yüzdelerini görebilmeli.
