@@ -22,3 +22,13 @@ def get_winner(poll):
     max_votes = max(poll["votes"])
     index = poll["votes"].index(max_votes)
     return poll["options"][index]
+   def poll_percentages(poll):
+    total_votes = sum(poll["votes"])
+    if total_votes == 0:
+        return [0]*len(poll["votes"])
+    
+    percentages = []
+    for v in poll["votes"]:
+        percentages.append(round((v / total_votes) * 100, 2))
+    return percentages
+    
