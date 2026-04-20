@@ -19,10 +19,17 @@ def test_winner():
     vote(poll, 0)
     vote(poll, 0)
     vote(poll, 1)
-    assert get_winner(poll) == "A"   
+    assert get_winner(poll) == "A"  
+def test_percentages():
+    poll = create_poll("Test", ["A", "B"])
+    vote(poll, 0)
+    vote(poll, 0)
+    vote(poll, 1)
+    assert poll_percentages(poll) == [66.67, 33.33]
 
 # Testleri çalıştır
 test_create_poll()
 test_vote_and_results()
 test_winner()
+test_percentages()
 print("Tüm testler geçti!")
